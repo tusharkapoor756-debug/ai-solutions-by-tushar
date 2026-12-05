@@ -3,15 +3,16 @@ import Image from "next/image";
 import { home } from "@/lib/content";
 
 const practiceLinks = [
-  { label: "Website Design & Development", href: "/services#website-development" },
-  { label: "Custom Software & SaaS", href: "/services#custom-software" },
-  { label: "AI & Workflow Automation", href: "/services#ai-automation" },
-  { label: "Branding & Digital Design", href: "/services#branding-design" },
+  { label: "Website Design & Development", href: "/services/website-development" },
+  { label: "Custom Software & SaaS", href: "/services/custom-software" },
+  { label: "AI & Workflow Automation", href: "/services/ai-automation" },
+  { label: "Branding & Digital Design", href: "/services/branding-design" },
 ];
 
 const studioLinks = [
   { label: "All Services", href: "/services" },
   { label: "Selected Work", href: "/work" },
+  { label: "Insights & Blog", href: "/insights" },
   { label: "Capabilities", href: "/capabilities" },
   { label: "About Studio", href: "/about" },
   { label: "Project Inquiry", href: "/contact" },
@@ -134,7 +135,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://www.instagram.com/ai.solution_tushar"
+                  href="https://www.instagram.com/tusharlabs.in"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm text-foreground hover:text-primary transition-colors"

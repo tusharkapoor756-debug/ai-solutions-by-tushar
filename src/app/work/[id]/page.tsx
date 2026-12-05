@@ -20,8 +20,17 @@ export function generateMetadata({ params }: PageProps): Metadata {
   if (!project) return { title: "Project Case Study | TUSHAR LABS" };
 
   return {
-    title: `${project.title} — Case Study | TUSHAR LABS`,
+    title: `${project.title} — Case Study | Tushar Labs`,
     description: project.summary,
+    alternates: {
+      canonical: `https://www.tusharlabs.in/work/${project.id}`,
+    },
+    openGraph: {
+      title: `${project.title} — Case Study | Tushar Labs`,
+      description: project.summary,
+      url: `https://www.tusharlabs.in/work/${project.id}`,
+      type: "article",
+    },
   };
 }
 
@@ -29,8 +38,25 @@ export default function CaseStudyPage({ params }: PageProps) {
   const project = studioProjects.find((p) => p.id === params.id);
   if (!project) notFound();
 
+  const projectJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    name: project.title,
+    description: project.summary,
+    creator: {
+      "@type": "Organization",
+      name: "Tushar Labs",
+      url: "https://www.tusharlabs.in",
+    },
+    url: `https://www.tusharlabs.in/work/${project.id}`,
+  };
+
   return (
     <main className="min-h-screen py-12 sm:py-16 md:py-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(projectJsonLd) }}
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 space-y-12 sm:space-y-16">
         {/* Navigation Breadcrumb */}
         <div>

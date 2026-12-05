@@ -245,29 +245,29 @@ export const home = {
     ],
   },
   testimonials: {
-    label: "Client Proof",
+    label: "Google Reviews",
     heading: "What clients say about working with us.",
     items: [
       {
         id: "t1",
-        quote: "Tushar delivered our complete Safaronroads travel platform with immense speed and polish. The visual storytelling is world-class, our inquiry conversion jumped from week one, and collaborating directly with the engineer made the entire experience seamless.",
-        author: "Parth Dua",
-        role: "Founder, Safaronroads Travel",
-        location: "Delhi, India",
+        quote: "Amazing work.. delivered on time and perfect looking website made by Tushar labs.",
+        author: "Explore The Nation",
+        role: "★★★★★ · Google Local Guide (52 reviews)",
+        location: "Google Review",
       },
       {
         id: "t2",
-        quote: "We piloted KitchenZap across our restaurant operations and the impact was immediate. Food preparation delays dropped by 25% and order routing became completely error-free. It's built for real, fast-paced restaurant environments.",
-        author: "Rajeev Verma",
-        role: "Restaurant Partner & Early Pilot User",
-        location: "Delhi NCR, India",
+        quote: "Really liked the work by Tushar Labs the website design is clean and professional and the overall experience was smooth highly recommended.",
+        author: "LX HARSH YT",
+        role: "★★★★★ · Verified Client",
+        location: "Google Review",
       },
       {
         id: "t3",
-        quote: "Tushar Labs transformed how we handle incoming business inquiries. The automated AI pipeline qualifies client briefs on WhatsApp instantly 24/7 without missing a single lead. Tremendous ROI.",
-        author: "Pooja Malhotra",
-        role: "Director, Enterprise Advisory",
-        location: "Noida, India",
+        quote: "Got a number of leads after get in touch with Tushar labs. Founder Mr Tushar ji help me in making seo of my firm and guided me the best.",
+        author: "parth's_WorLd",
+        role: "★★★★★ · Google Local Guide (24 reviews)",
+        location: "Google Review",
       },
     ],
   },
@@ -286,7 +286,7 @@ export const home = {
     email: "tusharkapoor756@gmail.com",
     phone: "+91 93155 69638",
     hours: "Mon–Sat, 10am–7pm IST",
-    copyright: "© 2024 Tushar Labs. All rights reserved.",
+    copyright: "© 2026 Tushar Labs. All rights reserved.",
     builtWith: "Built with Next.js & precision.",
   },
 };
@@ -487,6 +487,29 @@ export const work = {
   },
   featured: [
     {
+      id: "flaura-candles",
+      num: "00",
+      name: "Flaura Candles",
+      category: "Luxury D2C E-Commerce",
+      industry: "D2C & Lifestyle",
+      statusType: "live",
+      tagline: "Editorial, mobile-first luxury candle storefront engineered for sub-second speed.",
+      overview:
+        "Flaura Candles is a luxury D2C ecommerce storefront built with Next.js and Tailwind CSS. Designed for sensory storytelling, fast image loading, and frictionless mobile shopping.",
+      problem:
+        "Artisanal D2C brands often lose mobile shoppers to slow, bloated ecommerce templates that fail to convey brand warmth.",
+      solution:
+        "Built a custom Next.js storefront with optimized imagery, clean product discovery, and fast mobile-first checkout deployed on Vercel.",
+      features: [
+        "Editorial luxury product showcase",
+        "Mobile-first responsive storefront",
+        "Sub-second image delivery & SEO metadata",
+      ],
+      stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+      role: "E-Commerce Design & Full-Stack Engineering",
+      outcomes: "Live production storefront at flaura-candles.vercel.app.",
+    },
+    {
       id: "nova-market",
       num: "01",
       name: "NOVA Market",
@@ -664,7 +687,7 @@ export const work = {
       ],
       stack: ["Python", "OpenAI", "LangChain", "FastAPI", "PostgreSQL"],
       role: "AI Engineer & Product Designer",
-      outcomes: "In active development. Beta launch planned for Q1 2025.",
+      outcomes: "In active development — pilot deployments available on request.",
     },
     {
       id: "nexus",

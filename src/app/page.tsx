@@ -3,6 +3,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import FadeUp from "@/components/FadeUp";
 import EstoraShowcase from "@/components/EstoraShowcase";
+import { TrackedWhatsAppLink } from "@/components/TrackedLink";
 import { home } from "@/lib/content";
 import { ArrowUpRight, Check, MessageSquare } from "lucide-react";
 
@@ -74,7 +75,8 @@ export default function HomePage() {
 
             {/* CTAs & Direct Contact */}
             <div className="flex flex-wrap items-center gap-3 sm:gap-4 mb-6">
-              <a
+              <TrackedWhatsAppLink
+                location="home_hero"
                 href="https://wa.me/919315569638?text=Hello%20Tushar%20Labs%2C%20I%20would%20like%20to%20start%20a%20project."
                 target="_blank"
                 rel="noopener noreferrer"
@@ -82,7 +84,7 @@ export default function HomePage() {
               >
                 <MessageSquare className="w-4 h-4" />
                 <span>Start on WhatsApp</span>
-              </a>
+              </TrackedWhatsAppLink>
               <Link
                 href="/work"
                 className="inline-flex items-center gap-1.5 px-5 py-2.5 sm:px-6 sm:py-3 text-xs sm:text-sm font-semibold font-mono rounded-sm border border-border text-foreground hover:border-primary hover:text-primary active:scale-95 transition-all"
@@ -369,16 +371,27 @@ export default function HomePage() {
       {/* ── 6. COMPACT CLIENT PROOF ── */}
       <section className="py-12 sm:py-16 border-b border-border" style={{ background: "hsl(var(--secondary))" }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <FadeUp className="mb-6">
-            <span className="font-mono text-xs text-primary tracking-widest uppercase block mb-1">
-              Client Feedback
-            </span>
-            <h2
-              className="text-2xl sm:text-3xl font-extrabold tracking-tight text-foreground"
-              style={{ fontFamily: "var(--font-heading)" }}
+          <FadeUp className="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <span className="font-mono text-xs text-primary tracking-widest uppercase block mb-1">
+                Client Feedback
+              </span>
+              <h2
+                className="text-2xl sm:text-3xl font-extrabold tracking-tight text-foreground"
+                style={{ fontFamily: "var(--font-heading)" }}
+              >
+                Built for Real Operational Results
+              </h2>
+            </div>
+            <a
+              href="https://share.google/IWDklfTaBNB0kf0D4"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-mono text-xs text-primary tracking-widest uppercase hover:underline shrink-0 inline-flex items-center gap-1"
             >
-              Built for Real Operational Results
-            </h2>
+              <span>Verify on Google Reviews</span>
+              <ArrowUpRight className="w-3.5 h-3.5" />
+            </a>
           </FadeUp>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">

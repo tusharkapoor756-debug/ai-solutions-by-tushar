@@ -18,6 +18,19 @@ const nextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      { source: "/insight", destination: "/insights", permanent: true },
+      { source: "/blog", destination: "/insights", permanent: true },
+      { source: "/blog/:slug", destination: "/insights/:slug", permanent: true },
+      { source: "/service", destination: "/services", permanent: true },
+      { source: "/works", destination: "/work", permanent: true },
+      { source: "/portfolio", destination: "/work", permanent: true },
+      { source: "/capability", destination: "/capabilities", permanent: true },
+      { source: "/about-us", destination: "/about", permanent: true },
+      { source: "/contact-us", destination: "/contact", permanent: true },
+    ];
+  },
 };
 
 export default nextConfig;

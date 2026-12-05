@@ -20,8 +20,17 @@ export function generateMetadata({ params }: PageProps): Metadata {
   if (!service) return { title: "Service | TUSHAR LABS" };
 
   return {
-    title: `${service.title} | Services | TUSHAR LABS`,
+    title: `${service.title} in Delhi NCR & India | Tushar Labs`,
     description: service.leadParagraph,
+    alternates: {
+      canonical: `https://www.tusharlabs.in/services/${service.slug}`,
+    },
+    openGraph: {
+      title: `${service.title} | Tushar Labs`,
+      description: service.leadParagraph,
+      url: `https://www.tusharlabs.in/services/${service.slug}`,
+      type: "website",
+    },
   };
 }
 
@@ -31,8 +40,26 @@ export default function ServiceDetailPage({ params }: PageProps) {
 
   const otherServices = studioServices.filter((s) => s.slug !== service.slug);
 
+  const serviceJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: service.title,
+    description: service.leadParagraph,
+    provider: {
+      "@type": "Organization",
+      name: "Tushar Labs",
+      url: "https://www.tusharlabs.in",
+    },
+    areaServed: ["Delhi NCR", "India", "Global"],
+    url: `https://www.tusharlabs.in/services/${service.slug}`,
+  };
+
   return (
     <main className="min-h-screen bg-void">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+      />
 
       {/* Breadcrumb */}
       <div className="border-b border-white/[0.07] py-4 bg-surface/50">

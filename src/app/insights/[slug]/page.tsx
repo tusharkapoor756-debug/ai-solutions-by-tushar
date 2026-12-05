@@ -40,8 +40,25 @@ export default function ArticleDetailPage({ params }: PageProps) {
 
   const otherArticles = studioArticles.filter((a) => a.slug !== article.slug);
 
+  const articleJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: article.title,
+    description: article.excerpt,
+    author: {
+      "@type": "Organization",
+      name: "Tushar Labs",
+      url: "https://www.tusharlabs.in",
+    },
+    url: `https://www.tusharlabs.in/insights/${article.slug}`,
+  };
+
   return (
     <main className="min-h-screen bg-void pb-24">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+      />
       {/* Accent Line */}
       <div className="h-0.5 w-full bg-primary" />
 

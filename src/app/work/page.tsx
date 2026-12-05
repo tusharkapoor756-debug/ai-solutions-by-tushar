@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import FadeUp from "@/components/FadeUp";
 import NovaMarketShowcase from "@/components/NovaMarketShowcase";
 import EstoraShowcase from "@/components/EstoraShowcase";
+import FlauraShowcase from "@/components/FlauraShowcase";
 import { work } from "@/lib/content";
 
 export const metadata: Metadata = {
@@ -118,6 +119,10 @@ export default function WorkPage() {
               ) : project.id === "estora" ? (
                 <FadeUp className="mb-10">
                   <EstoraShowcase />
+                </FadeUp>
+              ) : project.id === "flaura-candles" ? (
+                <FadeUp className="mb-10">
+                  <FlauraShowcase />
                 </FadeUp>
               ) : (
                 <FadeUp className="mb-8">

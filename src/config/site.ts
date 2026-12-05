@@ -217,6 +217,34 @@ export interface ProjectDetail {
 
 export const studioProjects: ProjectDetail[] = [
   {
+    id: "flaura-candles",
+    title: "Flaura Candles",
+    category: "Luxury D2C E-Commerce Storefront",
+    year: "2026",
+    status: "Live Product",
+    statusColor: "text-emerald-400 bg-emerald-950/40 border-emerald-800/40",
+    summary:
+      "An editorial, mobile-first luxury candle storefront engineered for sub-second image loading, sensory storytelling, and frictionless D2C checkout.",
+    problem:
+      "Artisanal and luxury D2C brands struggle with bloated ecommerce templates that load slowly on mobile and fail to convey brand warmth.",
+    solution:
+      "Built a custom Next.js storefront with optimized imagery, clean product discovery, and fast mobile-first checkout deployed on Vercel.",
+    role: "E-Commerce Design, Full-Stack Next.js Engineering, Performance & SEO.",
+    features: [
+      "Editorial luxury product showcase with optimized image loading",
+      "Mobile-first responsive storefront & thumb-friendly navigation",
+      "Fast collection browsing and gifting-ready product pages",
+      "SEO-structured metadata and OpenGraph tags",
+      "Sub-second edge delivery on Vercel",
+    ],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+    challenges:
+      "Balancing rich editorial product photography with sub-second mobile load speeds and zero layout shift.",
+    accent: "#F59E0B",
+    externalLink: "https://flaura-candles.vercel.app/",
+    nextProject: { id: "nova-market", title: "NOVA Market" },
+  },
+  {
     id: "nova-market",
     title: "NOVA Market",
     category: "Modern E-Commerce Marketplace",
