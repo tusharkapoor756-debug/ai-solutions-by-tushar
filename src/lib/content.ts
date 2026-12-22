@@ -174,9 +174,9 @@ export const home = {
   },
   pricing: {
     label: "Transparent Investment",
-    heading: "Simple, honest pricing. No agency markups.",
-    subheading:
-      "* Note: Yeh estimated investment range hai. Final price aapke business ki exact requirements, features aur scope par depend karega. Maintenance & ongoing support plans alag se available hain.",
+    subheading: "Simple, honest pricing. No agency markups.",
+    note:
+      "* Estimated starting investment based on your region. Final quote depends on exact scope, features, and integrations.",
     plans: [
       {
         id: "starter",

@@ -3,9 +3,10 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import FadeUp from "@/components/FadeUp";
 import EstoraShowcase from "@/components/EstoraShowcase";
+import PricingSection from "@/components/PricingSection";
 import { TrackedWhatsAppLink } from "@/components/TrackedLink";
 import { home } from "@/lib/content";
-import { ArrowUpRight, Check, MessageSquare } from "lucide-react";
+import { ArrowUpRight, MessageSquare } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Tushar Labs — Top Web Development Company & AI Automation Agency Delhi NCR",
@@ -317,73 +318,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── 5. TRANSPARENT INVESTMENT (CLEAN 4-COLUMN CARDS) ── */}
-      <section className="py-12 sm:py-16 bg-background border-b border-border">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <FadeUp className="mb-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-            <div>
-              <span className="font-mono text-xs text-primary tracking-widest uppercase block mb-1">
-                {home.pricing.label}
-              </span>
-              <h2
-                className="text-2xl sm:text-3xl font-extrabold tracking-tight text-foreground"
-                style={{ fontFamily: "var(--font-heading)" }}
-              >
-                Clear Estimates. Zero Agency Markup.
-              </h2>
-            </div>
-            <p className="font-mono text-[11px] text-muted-foreground">
-              Direct founder collaboration with fixed timelines.
-            </p>
-          </FadeUp>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {home.pricing.plans.map((plan) => (
-              <div
-                key={plan.id}
-                className={`p-5 rounded-sm border flex flex-col justify-between transition-all ${
-                  plan.popular ? "border-primary bg-primary/5" : "border-border bg-card/40"
-                }`}
-              >
-                <div>
-                  <div className="flex items-center justify-between mb-1">
-                    <h3 className="text-sm font-bold text-foreground">{plan.name}</h3>
-                    {plan.popular && (
-                      <span className="font-mono text-[9px] px-2 py-0.5 rounded-full bg-primary text-primary-foreground font-bold uppercase">
-                        Popular
-                      </span>
-                    )}
-                  </div>
-                  <p className="text-lg sm:text-xl font-extrabold text-foreground mb-1">{plan.price}</p>
-                  <p className="font-mono text-[10px] text-primary mb-4">{plan.timeline}</p>
-
-                  <ul className="space-y-1.5 mb-6 border-t border-border/60 pt-3">
-                    {plan.features.slice(0, 4).map((f) => (
-                      <li key={f} className="flex items-start gap-2 text-[11px] text-muted-foreground">
-                        <Check className="w-3.5 h-3.5 text-primary shrink-0 mt-0.5" />
-                        <span>{f}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <a
-                  href="https://wa.me/919315569638?text=Hello%20Tushar%20Labs%2C%20I%20would%20like%20to%20discuss%20a%20project."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={`w-full py-2 text-center text-xs font-mono font-semibold rounded-sm transition-all ${
-                    plan.popular
-                      ? "bg-primary text-primary-foreground hover:opacity-90"
-                      : "border border-border text-foreground hover:border-primary hover:text-primary"
-                  }`}
-                >
-                  Book Slot →
-                </a>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* ── 5. TRANSPARENT INVESTMENT (AUTO-LOCATION CURRENCY) ── */}
+      <PricingSection
+        label={home.pricing.label}
+        subheading={home.pricing.note}
+        plans={home.pricing.plans}
+      />
 
       {/* ── 6. COMPACT CLIENT PROOF ── */}
       <section className="py-12 sm:py-16 border-b border-border" style={{ background: "hsl(var(--secondary))" }}>
