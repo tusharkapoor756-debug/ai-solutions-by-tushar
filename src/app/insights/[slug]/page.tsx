@@ -1,8 +1,9 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { ArrowLeft, ArrowUpRight, CheckCircle2, Clock, Share2, Sparkles, AlertCircle } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, CheckCircle2, Clock, Sparkles, AlertCircle, ExternalLink } from "lucide-react";
 import { studioArticles } from "@/config/articles";
 
 interface PageProps {
@@ -100,10 +101,53 @@ export default function ArticleDetailPage({ params }: PageProps) {
         </div>
 
         {/* Audience Pill */}
-        <div className="p-4 rounded-sm border border-border bg-card/50 flex items-center justify-between font-mono text-xs">
-          <span className="text-muted-foreground">Target Audience:</span>
-          <span className="text-foreground font-semibold">{article.targetAudience}</span>
+        <div className="p-4 rounded-sm border border-border bg-card/50 flex flex-wrap items-center justify-between gap-3 font-mono text-xs">
+          <div>
+            <span className="text-muted-foreground mr-2">Target Audience:</span>
+            <span className="text-foreground font-semibold">{article.targetAudience}</span>
+          </div>
+          {article.liveUrl && (
+            <a
+              href={article.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-primary font-bold hover:underline"
+            >
+              <span>Visit Live Platform</span>
+              <ExternalLink className="w-3.5 h-3.5" />
+            </a>
+          )}
         </div>
+
+        {/* Optional Real Screenshots Gallery */}
+        {article.screenshots && article.screenshots.length > 0 && (
+          <div className="space-y-4">
+            <span className="font-mono text-xs text-primary uppercase tracking-widest block">
+              Real Software Screenshots
+            </span>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {article.screenshots.map((shot) => (
+                <div
+                  key={shot.src}
+                  className="overflow-hidden rounded-sm border border-border bg-card/40"
+                >
+                  <div className="relative aspect-[16/10] w-full bg-[#07090E]">
+                    <Image
+                      src={shot.src}
+                      alt={shot.caption}
+                      fill
+                      className="object-contain"
+                      sizes="(max-width: 768px) 100vw, 480px"
+                    />
+                  </div>
+                  <p className="p-3 text-xs text-muted-foreground border-t border-border">
+                    {shot.caption}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
 
         {/* Section 1: The Problem */}
         <div className="pt-6 space-y-4 border-t border-border">

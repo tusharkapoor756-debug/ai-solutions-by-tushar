@@ -3,11 +3,17 @@ export interface Article {
   title: string;
   tagline: string;
   excerpt: string;
-  category: "Restaurant Tech & SaaS" | "Web Development & Growth" | "Automation & Operations";
+  category:
+    | "Desktop Software & Productivity"
+    | "Restaurant Tech & SaaS"
+    | "Web Development & Growth"
+    | "Automation & Operations";
   readTime: string;
   date: string;
   featured: boolean;
   relatedService?: string;
+  liveUrl?: string;
+  screenshots?: { src: string; caption: string }[];
   targetAudience: string;
   content: {
     problemStatement: string;
@@ -23,6 +29,63 @@ export interface Article {
 }
 
 export const studioArticles: Article[] = [
+  {
+    slug: "how-we-built-personal-life-os-offline-first-desktop-app",
+    title: "How We Built Personal Life OS (v3.7.0): An Offline-First Focus & Execution System for Windows",
+    tagline: "Why browser timers fail deep work, and how we engineered an exact wall-clock desktop OS with anti-cheating proof-of-work.",
+    excerpt: "Most productivity apps are glorified checklists that drift in background tabs and charge monthly rent for basic timers. Here is how we built Personal Life OS (v3.7.0) — an offline-first Windows .exe + PWA with zero-drift wall-clock timing, smart overtime nudges, and English/Hinglish onboarding.",
+    category: "Desktop Software & Productivity",
+    readTime: "7 min read",
+    date: "December 2026",
+    featured: true,
+    relatedService: "custom-software",
+    liveUrl: "https://lifeos.tusharlabs.in",
+    targetAudience: "Founders, Engineers, Students & High-Output Solo Operators",
+    screenshots: [
+      {
+        src: "/images/pages/work/life-os/live-focus.png",
+        caption: "Live Focus — Exact wall-clock timer, Start Block → Break/Pause → Resume, and Completed / Up Next strips.",
+      },
+      {
+        src: "/images/pages/work/life-os/planner-habits.png",
+        caption: "Planner & Habits — Optional task estimates (15m–2h), over-capacity warnings, and daily habit tracking.",
+      },
+      {
+        src: "/images/pages/work/life-os/auto-tracker.png",
+        caption: "Auto Tracker — Automated session logging and proof-of-work accountability.",
+      },
+      {
+        src: "/images/pages/work/life-os/diary-sop.png",
+        caption: "Diary & SOP — Daily reflection, personal playbooks, and Kal Ka #1 Priority workflow.",
+      },
+    ],
+    content: {
+      problemStatement:
+        "Serious builders and solo operators face a quiet productivity trap: browser-based Pomodoro timers throttle and drift whenever tabs go to the background, cloud SaaS tools lock simple daily workflows behind recurring subscriptions and internet access, and normal to-do apps let you check off tasks without any real proof of work.",
+      whyTraditionalSolutionsFail: [
+        "Browser tab throttling causes JS interval timers to lose minutes during long deep-work blocks.",
+        "Cloud-only apps break or lag when offline and lock personal execution data behind monthly paywalls.",
+        "Zero friction against cheating: you can mark a 90-minute task 'done' after 5 minutes with no verification.",
+        "Over-packed daily planners let you add 14 hours of tasks into an 8-hour day with zero capacity warnings."
+      ],
+      theSolutionArchitecture: {
+        headline: "The Personal Life OS Architecture: Exact Wall-Clock Execution + Offline-First Ownership",
+        description:
+          "We engineered Personal Life OS (v3.7.0) as an offline-first Windows desktop app (both Setup and Portable .exe) alongside a PWA and Cloudflare D1 sync readiness — built around real execution psychology rather than vanity streaks.",
+        keyPoints: [
+          "Exact Wall-Clock Work Timer: Computes elapsed time against system wall-clock timestamps so background throttling or sleep never causes timer drift.",
+          "Start Block → Break/Pause → Resume + Smart Overtime Nudge: When a block finishes, choose +15m Extend, Done & Next, or Pause & Switch instead of losing flow.",
+          "Anti-Cheating Proof-of-Work & Early Finish Checks: Prevents accidental or dishonest task completions without real logged focus time.",
+          "Optional Task Estimates (15m–2h) + Over-Capacity Warnings: Alerts you before you overload a focus block beyond realistic time limits.",
+          "Kal Ka #1 Priority Modal, Completed/Up Next Strips & Bilingual Onboarding: Automatic international timezone detection plus instant English/Hinglish onboarding."
+        ]
+      },
+      realWorldImpact:
+        "Personal Life OS v3.7.0 is live at lifeos.tusharlabs.in (hosted on Cloudflare Workers) with Windows Setup and Portable .exe builds — giving operators a zero-distraction, zero-subscription execution system that works anywhere, even completely offline.",
+      actionableTakeaway:
+        "Try Personal Life OS v3.7.0 live at lifeos.tusharlabs.in, or if you want a custom offline-first desktop application or internal productivity tool engineered for your team, message us directly on WhatsApp."
+    }
+  },
   {
     slug: "how-we-built-kitchenzap-restaurant-pos-saas",
     title: "How We Built KitchenZap: Tackling High Commissions & Order Chaos for Modern Restaurants",

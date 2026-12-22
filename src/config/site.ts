@@ -217,6 +217,36 @@ export interface ProjectDetail {
 
 export const studioProjects: ProjectDetail[] = [
   {
+    id: "personal-life-os",
+    title: "Tushar Labs — Personal Life OS (v3.7.0)",
+    category: "Desktop Software / Productivity OS",
+    year: "2026",
+    status: "Live Product",
+    statusColor: "text-emerald-400 bg-emerald-950/40 border-emerald-800/40",
+    summary:
+      "An offline-first Windows desktop application (Setup + Portable .exe) and PWA built for deep execution discipline — featuring an exact wall-clock timer, anti-cheating proof-of-work, and Hinglish/English onboarding.",
+    problem:
+      "Browser-based timers suffer from background tab throttling and drift, while cloud productivity SaaS tools require constant internet, recurring subscriptions, and offer zero real execution accountability.",
+    solution:
+      "Engineered an offline-first Electron + PWA desktop system with exact wall-clock timing, Start Block → Break/Pause → Resume flow, task estimates with over-capacity warnings, smart overtime nudges, and Cloudflare D1 sync readiness.",
+    role: "Product Architecture, Full-Stack & Desktop Engineering, UI/UX Design.",
+    features: [
+      "Exact Wall-Clock Work Timer with zero background drift",
+      "Start Block → Break/Pause → Resume execution workflow",
+      "Anti-Cheating Proof-of-Work & Early Finish verification checks",
+      "Optional Task Estimates (15m–2h) + Block Over-Capacity Warnings",
+      "Smart Overtime Nudge (+15m Extend / Done & Next / Pause & Switch)",
+      "Completed / Up Next strips & Kal Ka #1 Priority popup modal",
+      "International Timezone auto-detection & English/Hinglish onboarding",
+    ],
+    tech: ["Electron", "React", "TypeScript", "Tailwind CSS", "PWA", "Cloudflare D1"],
+    challenges:
+      "Guaranteeing millisecond-accurate wall-clock timing across system sleep, background throttling, and pause/resume transitions while keeping local state 100% offline-safe.",
+    accent: "#FF5500",
+    externalLink: "https://lifeos.tusharlabs.in",
+    nextProject: { id: "flaura-candles", title: "Flaura Candles" },
+  },
+  {
     id: "flaura-candles",
     title: "Flaura Candles",
     category: "Luxury D2C E-Commerce Storefront",

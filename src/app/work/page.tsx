@@ -5,6 +5,7 @@ import FadeUp from "@/components/FadeUp";
 import NovaMarketShowcase from "@/components/NovaMarketShowcase";
 import EstoraShowcase from "@/components/EstoraShowcase";
 import FlauraShowcase from "@/components/FlauraShowcase";
+import LifeOsShowcase from "@/components/LifeOsShowcase";
 import { work } from "@/lib/content";
 
 export const metadata: Metadata = {
@@ -112,7 +113,11 @@ export default function WorkPage() {
               </FadeUp>
 
               {/* Showcase presentation: NOVA Market or ESTORA interactive dual-device showcase OR standard cover */}
-              {project.id === "nova-market" ? (
+              {project.id === "personal-life-os" ? (
+                <FadeUp className="mb-10">
+                  <LifeOsShowcase />
+                </FadeUp>
+              ) : project.id === "nova-market" ? (
                 <FadeUp className="mb-10">
                   <NovaMarketShowcase />
                 </FadeUp>

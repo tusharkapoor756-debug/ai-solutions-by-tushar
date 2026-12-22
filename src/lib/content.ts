@@ -481,11 +481,42 @@ export const work = {
     heading: "Systems built for real operations.",
     subheading:
       "A mix of live products, engineering projects, and early-stage concepts — each one a distinct problem worth solving.",
-    stat1: "7 Projects",
-    stat2: "5 Live Products",
-    stat3: "5 Industry Verticals",
+    stat1: "9 Projects",
+    stat2: "6 Live Products",
+    stat3: "6 Industry Verticals",
   },
   featured: [
+    {
+      id: "personal-life-os",
+      num: "FLAGSHIP",
+      name: "Tushar Labs — Personal Life OS (v3.7.0)",
+      category: "Desktop Software / Productivity OS",
+      industry: "Personal Productivity & Systems",
+      statusType: "live",
+      tagline: "Offline-first Windows focus & execution OS with zero-drift wall-clock timing and anti-cheating proof-of-work.",
+      overview:
+        "Personal Life OS (v3.7.0) is an offline-first Windows desktop application (Setup + Portable .exe) and PWA built with Electron, React, and Cloudflare D1 readiness. Engineered for deep execution discipline, it replaces fragmented timers and to-do lists with an exact wall-clock focus engine, capacity-aware planning, and real proof-of-work accountability.",
+      problem:
+        "Browser-based productivity timers drift when tabs throttle in the background, cloud apps lock basic workflows behind monthly subscriptions and internet access, and standard checklists let users mark tasks done without real execution.",
+      solution:
+        "Built a native offline-first Windows .exe and PWA powered by an exact wall-clock work timer, Start Block -> Break/Pause -> Resume flow, anti-cheating proof-of-work & early-finish checks, smart overtime nudges, and English/Hinglish onboarding.",
+      features: [
+        "Exact Wall-Clock Work Timer (zero background drift)",
+        "Start Block → Break/Pause → Resume execution flow",
+        "Anti-Cheating Proof-of-Work & Early Finish checks",
+        "Optional Task Estimates (15m–2h) + Over-Capacity Warnings",
+        "Smart Overtime Nudge (+15m Extend / Done & Next / Pause & Switch)",
+        "Completed / Up Next strips & Kal Ka #1 Priority popup modal",
+        "International Timezone auto-detection & English/Hinglish onboarding",
+        "Offline-first Windows .exe (Setup + Portable) + PWA + Cloudflare D1 ready",
+      ],
+      projectType: "Flagship Desktop + PWA Product",
+      role: "Product Architecture, Desktop Engineering & UI/UX",
+      stack: ["Electron", "React", "TypeScript", "Tailwind CSS", "PWA", "Cloudflare D1"],
+      outcomes: "Live v3.7.0 release with landing page deployed on Cloudflare Workers at lifeos.tusharlabs.in.",
+      liveUrl: "https://lifeos.tusharlabs.in",
+      liveLabel: "Explore Live Platform",
+    },
     {
       id: "flaura-candles",
       num: "00",

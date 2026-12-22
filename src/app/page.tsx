@@ -174,8 +174,25 @@ export default function HomePage() {
             <EstoraShowcase />
           </FadeUp>
 
-          {/* Quick Case Study Strip (NOVA Market & KitchenZap) */}
-          <div className="mt-8 pt-8 border-t border-border grid grid-cols-1 sm:grid-cols-2 gap-4">
+          {/* Quick Case Study Strip (Personal Life OS, NOVA Market & KitchenZap) */}
+          <div className="mt-8 pt-8 border-t border-border grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <Link
+              href="/work#personal-life-os"
+              className="group p-4 rounded-sm border border-primary/40 bg-card/60 hover:border-primary transition-all flex items-center justify-between"
+            >
+              <div>
+                <span className="font-mono text-[10px] text-primary uppercase tracking-widest block mb-0.5">
+                  Flagship / Live Desktop OS v3.7.0
+                </span>
+                <h3 className="text-sm sm:text-base font-bold text-foreground group-hover:text-primary transition-colors">
+                  Personal Life OS — Offline-First Focus App
+                </h3>
+              </div>
+              <span className="font-mono text-xs text-primary group-hover:translate-x-1 transition-transform">
+                View →
+              </span>
+            </Link>
+
             <Link
               href="/work#nova-market"
               className="group p-4 rounded-sm border border-border bg-card/60 hover:border-primary transition-all flex items-center justify-between"
